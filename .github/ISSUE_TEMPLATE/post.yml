@@ -1,0 +1,13 @@
+name: Community post / Topluluk gönderisi
+description: Start a discussion / Sohbet başlat
+title: "[Community] "
+body:
+  - type: markdown
+    attributes:
+      value: "Public. Keep the title prefix for XLite. Never include private data. / Herkese açık. XLite için başlık önekini koru. Özel bilgi paylaşma."
+  - type: textarea
+    id: details
+    attributes:
+      label: Post / Gönderi
+    validations:
+      required: true
